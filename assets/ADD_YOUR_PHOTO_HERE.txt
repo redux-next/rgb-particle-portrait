@@ -1,0 +1,2 @@
+Place your portrait image in this folder and name it portrait.jpg
+Or run: python main.py --image "/full/path/to/your-photo.jpg"
