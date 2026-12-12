@@ -113,8 +113,6 @@ Navigate into the project:
 cd particle-portrait
 ```
 
-Replace `YOUR_USERNAME` with your GitHub username and update the repository URL if needed.
-
 ### 2. Install Python
 
 Python 3.13 is recommended.
