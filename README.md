@@ -520,8 +520,6 @@ git checkout -b feature/your-feature
 
 This project is currently distributed without an explicit license.
 
-Add a `LICENSE` file before granting others permission to reuse, modify, or distribute the source code.
-
 ---
 
 ## Acknowledgements
