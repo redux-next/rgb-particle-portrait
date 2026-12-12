@@ -104,7 +104,7 @@ particle_portrait/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/particle-portrait.git
+git clone https://github.com/redux-next/particle-portrait.git
 ```
 
 Navigate into the project:
